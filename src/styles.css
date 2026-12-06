@@ -3,6 +3,7 @@
     margin: 0;
     font-family: Arial, Helvetica, sans-serif;
 }
+
 img {
     width: 50%;    
 }
@@ -11,18 +12,16 @@ div {
     Padding: 10px;
     text-align: center;
 }
-body {
-    display: flex;
-    flex-direction: column;
-}
+
 header {
     height: 150px;
     position: sticky;
     z-index: 100;
     top: 0;
     border-bottom: 3px solid gray;
-    display: flex;
-    justify-content: center;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    
 }
 
 
@@ -30,7 +29,6 @@ nav {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     justify-content: center;
-    gap: 50px;
     grid-column: 1 / 4;
 }
 
@@ -39,11 +37,15 @@ nav div {
 }
 
 .homediv{
-    width: 100%;
+    
     background-color: green;
 }
+
+.menudiv{
+    background-color: white;
+}
 .contactdiv {
-    width: 100%;
+    
     background-color: red;
 }
 
@@ -52,12 +54,28 @@ button {
     width: 100px;
     background-color: black;
     border-radius: 5px;
-    border-style: none;
+    border: 1px solid black;
     color: white;
+    cursor: pointer;
     
 
 }
 
-.content {
-    margin-top: 50px;
+button:active {
+    background-color: white;
+    color: black;
+}
+#content {
+    padding-top: 50px;
+    font-size: 2rem;
+    background-color: thistle;
+    
+}
+
+#content p {
+    font-size: 1.5rem;
+}
+
+#content * {
+    padding-bottom: 20px;
 }
